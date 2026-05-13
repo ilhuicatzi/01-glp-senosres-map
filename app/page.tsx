@@ -51,6 +51,7 @@ export default function Home() {
                       fill
                       className="object-contain rounded-2xl"
                       sizes="(max-width: 768px) 100vw, 40vw"
+                      loading="eager"
                     />
                   </div>
 
