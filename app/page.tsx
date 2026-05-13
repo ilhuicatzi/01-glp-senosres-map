@@ -23,7 +23,7 @@ export default function Home() {
       <main className="max-w-4xl mx-auto space-y-16">
         {/* Header Section */}
         <section className="text-center space-y-6">
-          <Badge variant="outline" className="text-xs uppercase tracking-widest px-3 py-1 mb-2 bg-white dark:bg-zinc-900">
+          <Badge variant="outline" className="text-sm uppercase tracking-widest px-3 py-1 mb-2 bg-white dark:bg-zinc-900">
             Guía Técnica
           </Badge>
           <h1 className="text-4xl md:text-5xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">
